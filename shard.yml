@@ -1,0 +1,10 @@
+name: ara3482
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shade Garden Sowing Calendar — turns a sowing day for shade beds into germination, harvest and succession dates (ARA 3482, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3482:
+    main: src/main.cr
