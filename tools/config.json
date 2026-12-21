@@ -1,0 +1,33 @@
+{
+ "n": 3482,
+ "name": "Shade Garden Sowing Calendar",
+ "function": "turns a sowing day for shade beds into germination, harvest and succession dates",
+ "palette": "#818cf8",
+ "layout": "split",
+ "port": 34820,
+ "defaults": [
+  60.0,
+  12.0,
+  75.0,
+  14.0
+ ],
+ "result": [
+  72.0,
+  135.0,
+  74.0,
+  63.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 #818cf888 34 100 58 102 84 L18 84 #818cf820 58 32 34 60 18Z\" fill=\"#818cf8\" opacity=\".85\"/><path d=\"M60 84 V106\" stroke=\"#818cf8\" stroke-width=\"7\"/></svg>"
+}
